@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manushree Aerospace — Autonomous Microgravity Labs for Orbital Biotech</title>
+<meta property="og:title" content="Manushree Aerospace">
+<meta property="og:description" content="Autonomous microgravity labs for orbital biotech. Based in Langley, BC.">
+<meta name="description" content="Manushree Aerospace designs modular space hardware and automated bio-payloads for cellular research and drug discovery in Low-Earth Orbit. Based in Langley, BC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+body{margin:0;background:#0B0D17}
+a{color:#00F0FF}a:hover{color:#7DF8FF}
+input,select,textarea{font:inherit;font-size:16px;color:#F4F6FB;background:#121527;border:1px solid #2A2F4A;border-radius:10px;padding:12px 14px;min-height:48px;width:100%;box-sizing:border-box}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid #00F0FF;outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;cursor:pointer}
+@media(max-width:760px){.nav-links{display:none!important}.hero h1{font-size:40px!important}}
+@keyframes drift{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.orbit{transform-origin:260px 260px;animation:drift 60s linear infinite}
+@media(prefers-reduced-motion:reduce){.orbit{animation:none}}
+.flt{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #3A4060;background:transparent;color:#DCE1F0;font:inherit;font-size:15px;cursor:pointer}
+.flt[aria-pressed=true]{background:#F4F6FB;color:#0B0D17;border-color:#F4F6FB}
+.fl{display:flex;flex-direction:column;gap:6px;font-size:15px;color:#B8BFD6}
+html{scroll-behavior:smooth;scroll-padding-top:80px}</style>
+</head>
+<body>
+
+<div style="background: #0B0D17; color: #F4F6FB; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6; overflow-x: clip">
+
+<header style="position: sticky; top: 0; z-index: 5; background: rgba(11,13,23,0.88); backdrop-filter: blur(10px); border-bottom: 1px solid #1C2036">
+<nav style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; color: #F4F6FB; text-decoration: none; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px">
+<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="5" fill="#10B981"></circle><ellipse cx="15" cy="15" rx="13" ry="5.5" fill="none" stroke="#00F0FF" stroke-width="1.8" transform="rotate(-25 15 15)"></ellipse></svg>
+Manushree Aerospace</a>
+<div class="nav-links" style="display: flex; gap: 28px; font-size: 15px">
+<a href="#mission" style="color: #B8BFD6; text-decoration: none">Mission</a>
+<a href="#roadmap" style="color: #B8BFD6; text-decoration: none">Roadmap</a>
+<a href="#team" style="color: #B8BFD6; text-decoration: none">Join us</a>
+<a href="#log" style="color: #B8BFD6; text-decoration: none">Research log</a>
+<a href="#contact" style="color: #B8BFD6; text-decoration: none">Contact</a>
+</div>
+<a href="#contact" class="btn" style="background: #00F0FF; color: #0B0D17; min-height: 44px; font-size: 15px">Join the Mission</a>
+</nav>
+</header>
+
+<section id="top" class="hero" style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; color: #10B981; font-weight: 600; font-size: 15px">Orbital biotech · Langley, British Columbia</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 60px; line-height: 1.04; font-weight: 700; text-wrap: balance">Autonomous Microgravity Labs for Orbital Biotech.</h1>
+<p style="margin: 0; font-size: 19px; color: #B8BFD6; max-width: 560px">Designing modular space hardware and automated bio-payloads to accelerate drug discovery and cellular research in Low-Earth Orbit.</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap">
+<a href="#team" class="btn" style="background: #00F0FF; color: #0B0D17">Join the Mission</a>
+<a href="#payload" class="btn" style="border: 1px solid #3A4060; color: #F4F6FB">View Payload Concept</a>
+</div>
+</div>
+<div id="payload" style="flex: 1 1 420px; display: flex; justify-content: center">
+<svg viewBox="0 0 520 520" style="width: 100%; max-width: 520px; height: auto" role="img" aria-label="Concept sketch of a CubeSat bio-payload: a 3U satellite with a microfluidic cell-culture chip inside, orbiting Earth">
+<defs><radialGradient id="earth" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#1B4E6B"></stop><stop offset="1" stop-color="#0B1A2A"></stop></radialGradient><linearGradient id="body" x1="0" x2="1"><stop offset="0" stop-color="#2A3150"></stop><stop offset="1" stop-color="#171B30"></stop></linearGradient></defs>
+<circle cx="260" cy="260" r="150" fill="url(#earth)"></circle>
+<path d="M150 230 q40 -30 80 -10 t70 20 M180 300 q50 20 110 -5" stroke="#10B981" stroke-opacity="0.45" stroke-width="10" fill="none" stroke-linecap="round"></path>
+<circle cx="260" cy="260" r="150" fill="none" stroke="#00F0FF" stroke-opacity="0.35" stroke-width="2"></circle>
+<g class="orbit"><ellipse cx="260" cy="260" rx="235" ry="235" fill="none" stroke="#00F0FF" stroke-opacity="0.25" stroke-dasharray="4 8"></ellipse></g>
+<g transform="translate(340 70) rotate(18)">
+<rect x="-70" y="10" width="56" height="120" rx="4" fill="#0E2A3A" stroke="#00F0FF" stroke-opacity="0.6"></rect>
+<rect x="104" y="10" width="56" height="120" rx="4" fill="#0E2A3A" stroke="#00F0FF" stroke-opacity="0.6"></rect>
+<path d="M-70 40h56M-70 70h56M-70 100h56M104 40h56M104 70h56M104 100h56" stroke="#00F0FF" stroke-opacity="0.35"></path>
+<rect x="-10" y="0" width="110" height="140" rx="8" fill="url(#body)" stroke="#5A6390"></rect>
+<rect x="6" y="18" width="78" height="58" rx="6" fill="#0B0D17" stroke="#00F0FF"></rect>
+<path d="M14 34h24q8 0 8 8v4q0 8 8 8h22" stroke="#00F0FF" stroke-width="2.5" fill="none"></path>
+<circle cx="28" cy="58" r="6" fill="#10B981"></circle><circle cx="44" cy="64" r="4" fill="#10B981" fill-opacity="0.7"></circle><circle cx="66" cy="36" r="5" fill="#10B981" fill-opacity="0.85"></circle>
+<rect x="6" y="88" width="78" height="10" rx="3" fill="#2E3558"></rect><rect x="6" y="106" width="50" height="10" rx="3" fill="#2E3558"></rect>
+</g>
+<text x="40" y="470" fill="#8A93B2" font-family="Inter, sans-serif" font-size="14">Concept: 3U CubeSat with an automated microfluidic culture chip</text>
+</svg>
+</div>
+</section>
+
+<section id="mission" style="background: #10132A; border-block: 1px solid #1C2036">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="max-width: 760px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; line-height: 1.1">Our mission</h2>
+<p style="margin: 0; font-size: 20px; color: #DCE1F0">Build the automated, miniaturized labs that let living systems be studied — and eventually sustained — in orbit.</p>
+<p style="margin: 0; color: #B8BFD6">Space isn't just rockets. Keeping cells, plants and people alive in orbit is one of the biggest bottlenecks in the industry. Manushree Aerospace is founded from the biology side of that problem: we start with what living systems need, then design the hardware around them.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 24px">
+<article style="background: #0B0D17; border: 1px solid #22304A; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" fill="none" stroke="#10B981" stroke-width="2"></circle><circle cx="17" cy="19" r="5" fill="#10B981"></circle><circle cx="27" cy="26" r="4" fill="#10B981" fill-opacity="0.6"></circle></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px">Microgravity biotech</h3>
+<p style="margin: 0; color: #B8BFD6">Without gravity's interference, biology behaves differently — and that difference is useful on Earth.</p>
+<ul style="margin: 0; padding-left: 20px; color: #DCE1F0; display: flex; flex-direction: column; gap: 8px">
+<li><strong>3D cell culture</strong> — cells grow into tissue-like structures without settling flat.</li>
+<li><strong>Protein crystallization</strong> — larger, more ordered crystals for structure-based drug design.</li>
+<li><strong>Accelerated disease modeling</strong> — studying processes such as muscle and bone loss on compressed timelines.</li>
+<li><strong>Bioregenerative life support</strong> — the long-term goal of keeping crews and plants alive on long missions.</li>
+</ul>
+</article>
+<article style="background: #0B0D17; border: 1px solid #1E3A48; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect x="10" y="8" width="24" height="28" rx="3" fill="none" stroke="#00F0FF" stroke-width="2"></rect><path d="M2 14h8M2 22h8M34 14h8M34 22h8M15 16h8q3 0 3 3v2q0 3 3 3" stroke="#00F0FF" stroke-width="2" fill="none"></path></svg>
+<h3 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px">Space hardware &amp; payloads</h3>
+<p style="margin: 0; color: #B8BFD6">Experiments in orbit have to run themselves. That's an engineering problem.</p>
+<ul style="margin: 0; padding-left: 20px; color: #DCE1F0; display: flex; flex-direction: column; gap: 8px">
+<li><strong>Miniaturized microfluidic chambers</strong> — feeding, dosing and sampling cells automatically.</li>
+<li><strong>Thermal &amp; environmental control</strong> — holding cultures at stable temperature and gas levels.</li>
+<li><strong>CubeSat-compatible flight hardware</strong> — standard form factors for affordable rideshare launches.</li>
+<li><strong>Onboard imaging &amp; telemetry</strong> — getting data down without bringing samples back.</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+
+<section id="roadmap" style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; line-height: 1.1">Technology roadmap</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px">
+<div style="border-top:3px solid #10B981;padding-top:24px;display:flex;flex-direction:column;gap:10px"><span style="font-size:15px;color:#10B981;font-weight:600">Phase 1</span><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:24px;line-height:1.2">Ground analog &amp; simulation</h3><p style="margin:0;color:#B8BFD6">Clinostat testing and microfluidic prototyping in the lab to establish baselines for cell growth under simulated microgravity.</p><span style="font-size:14px;color:#8A93B2">Now — starting at TWU</span></div><div style="border-top:3px solid #00F0FF;padding-top:24px;display:flex;flex-direction:column;gap:10px"><span style="font-size:15px;color:#00F0FF;font-weight:600">Phase 2</span><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:24px;line-height:1.2">Suborbital / parabolic flight</h3><p style="margin:0;color:#B8BFD6">Testing hardware resilience, vibration tolerance and automated fluid handling on short real-microgravity flights.</p><span style="font-size:14px;color:#8A93B2">Next — seeking flight partners</span></div><div style="border-top:3px solid #F4F6FB;padding-top:24px;display:flex;flex-direction:column;gap:10px"><span style="font-size:15px;color:#F4F6FB;font-weight:600">Phase 3</span><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:24px;line-height:1.2">Low-Earth Orbit deployment</h3><p style="margin:0;color:#B8BFD6">Full CubeSat bio-payload launch: an autonomous culture experiment running in orbit with data downlinked to Earth.</p><span style="font-size:14px;color:#8A93B2">Goal</span></div>
+</div>
+</section>
+
+<section id="team" style="background: linear-gradient(180deg, #0E2530 0%, #0B0D17 100%); border-block: 1px solid #1E3A48">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; color: #00F0FF; font-weight: 600; font-size: 15px">We're building the founding team</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; line-height: 1.1">Looking for CAD, Embedded Systems and Aerospace Engineering collaborators across BC.</h2>
+<p style="margin: 0; color: #B8BFD6">The biology is covered. We need engineers who want to put it in orbit — students and early-career builders from UBC, SFU, BCIT and beyond, especially if you've worked on a rocketry, CubeSat or Launch Canada team.</p>
+<a href="#contact" class="btn" style="background: #00F0FF; color: #0B0D17; align-self: flex-start">Apply to collaborate</a>
+</div>
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 14px">
+<div style="background:rgba(11,13,23,0.7);border:1px solid #2A3A52;border-radius:14px;padding:20px 22px"><h3 style="margin:0 0 4px;font-family:'Space Grotesk',sans-serif;font-size:20px">CAD / Mechanical engineer</h3><p style="margin:0;color:#B8BFD6;font-size:16px">Design the CubeSat payload structure, fluid manifolds and enclosures (SolidWorks, Fusion or Onshape).</p></div><div style="background:rgba(11,13,23,0.7);border:1px solid #2A3A52;border-radius:14px;padding:20px 22px"><h3 style="margin:0 0 4px;font-family:'Space Grotesk',sans-serif;font-size:20px">Embedded systems engineer</h3><p style="margin:0;color:#B8BFD6;font-size:16px">Pumps, sensors, imaging and flight software on microcontrollers; power and data budgets.</p></div><div style="background:rgba(11,13,23,0.7);border:1px solid #2A3A52;border-radius:14px;padding:20px 22px"><h3 style="margin:0 0 4px;font-family:'Space Grotesk',sans-serif;font-size:20px">Aerospace engineer</h3><p style="margin:0;color:#B8BFD6;font-size:16px">Thermal control, vibration and launch loads, and the path to flight readiness.</p></div><div style="background:rgba(11,13,23,0.7);border:1px solid #2A3A52;border-radius:14px;padding:20px 22px"><h3 style="margin:0 0 4px;font-family:'Space Grotesk',sans-serif;font-size:20px">Advisors</h3><p style="margin:0;color:#B8BFD6;font-size:16px">Professors, CubeSat veterans and space-industry mentors who can help us avoid costly mistakes.</p></div>
+</div>
+</div>
+</section>
+
+<section id="log" style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; line-height: 1.1">Research log</h2>
+<p style="margin: 0; color: #B8BFD6">Short, honest updates: papers we're reading, bench experiments at TWU, and concepts in development.</p>
+</div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap" role="group" aria-label="Filter posts">
+<button type="button" class="flt" data-f="All" aria-pressed="true">All</button><button type="button" class="flt" data-f="Reading notes" aria-pressed="false">Reading notes</button><button type="button" class="flt" data-f="Lab update" aria-pressed="false">Lab update</button><button type="button" class="flt" data-f="Concept" aria-pressed="false">Concept</button>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 24px">
+<article data-kind="Reading notes" style="background:#121527;border:1px solid #22263F;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px"><div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span style="color:#10B981;font-weight:600">Reading notes</span><span style="color:#8A93B2">Nov 2026</span></div><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:21px;line-height:1.25">How clinostats fake microgravity — and where they fall short</h3><p style="margin:0;color:#B8BFD6;font-size:16px">A summary of the ground-analog literature: 2D clinostats vs random positioning machines, and what each can and cannot tell us about cell behaviour.</p></article><article data-kind="Lab update" style="background:#121527;border:1px solid #22263F;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px"><div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span style="color:#00F0FF;font-weight:600">Lab update</span><span style="color:#8A93B2">Nov 2026</span></div><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:21px;line-height:1.25">First bench setup: a DIY clinostat for 3D cell culture</h3><p style="margin:0;color:#B8BFD6;font-size:16px">Planning a low-cost rotating culture rig in the TWU biology labs to start comparing static and rotated cultures.</p></article><article data-kind="Concept" style="background:#121527;border:1px solid #22263F;border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px"><div style="display:flex;justify-content:space-between;gap:12px;font-size:14px"><span style="color:#A78BFA;font-weight:600">Concept</span><span style="color:#8A93B2">Oct 2026</span></div><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:21px;line-height:1.25">Payload concept v0: a self-feeding culture chip in a 3U CubeSat</h3><p style="margin:0;color:#B8BFD6;font-size:16px">Early sketch of the microfluidic loop, pump and imaging stack, and the open engineering questions we need collaborators for.</p></article>
+</div>
+
+</section>
+
+<section id="contact" style="background: #10132A; border-top: 1px solid #1C2036">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 56px">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; line-height: 1.1">Founder</h2>
+<div style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap">
+<!-- YOUR PHOTO: upload a square photo named founder.jpg next to this file -->
+<img src="founder.jpg" alt="Founder of Manushree Aerospace" width="120" height="120" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; background: #1A1F38; border: 2px solid #00F0FF; flex: none">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<!-- YOUR DETAILS: edit the name, title, bio, email and LinkedIn below -->
+<strong style="font-family: 'Space Grotesk', sans-serif; font-size: 24px">Utpal Patel</strong>
+<span style="color: #10B981; font-weight: 600">Founder &amp; CEO</span>
+<span style="color: #B8BFD6; font-size: 16px">Biology, Trinity Western University</span>
+</div>
+</div>
+<p style="margin: 0; color: #DCE1F0">I'm a biology student at TWU building Manushree Aerospace from the life-science side of the space industry. I lead research direction, operations, partnerships and fundraising, and I'm looking for technical co-founders to build the flight hardware with me.</p>
+<p style="margin: 0; color: #B8BFD6; font-size: 16px">Email: <a href="mailto:manushreeaerospace@gmail.com">manushreeaerospace@gmail.com</a> · <a href="https://www.linkedin.com/in/utpal-patel-2b903a360">LinkedIn</a></p>
+</div>
+<div style="flex: 1 1 460px; background: #0B0D17; border: 1px solid #22263F; border-radius: 18px; padding: 32px">
+<!-- CONTACT FORM: create a free form at formspree.io and paste your form ID below -->
+<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" style="display:flex;flex-direction:column;gap:16px">
+<h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:26px">Join us / get in touch</h3>
+<label class="fl">Name<input name="name" required autocomplete="name"></label>
+<label class="fl">Email<input name="email" type="email" required autocomplete="email"></label>
+<label class="fl">I'm reaching out as<select name="role"><option>Engineer — CAD / mechanical</option><option>Engineer — embedded systems</option><option>Engineer — aerospace</option><option>Researcher / professor</option><option>Advisor or mentor</option><option>Investor or grant contact</option><option>Other</option></select></label>
+<label class="fl">Message<textarea name="message" rows="4" placeholder="What you work on, and how you'd like to help"></textarea></label>
+<button type="submit" class="btn" style="border:0;background:#00F0FF;color:#0B0D17;font-size:16px">Send message</button>
+</form>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #1C2036">
+<div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 14px; color: #8A93B2">
+<span>© 2026 Manushree Aerospace · Langley, BC, Canada</span>
+<span>Biology first. Built for orbit.</span>
+</div>
+</footer>
+</div>
+
+<script>
+document.querySelectorAll('.flt').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.flt').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('article[data-kind]').forEach(a=>a.style.display=(b.dataset.f==='All'||a.dataset.kind===b.dataset.f)?'':'none');
+}));
+</script>
+</body>
+</html>
